@@ -31,8 +31,7 @@
 
 ---
 
-![image](https://github.com/user-attachments/assets/1dbfc07a-ab62-413f-9e26-e3fbdec99fc0)
-
+![image](https://github.com/user-attachments/assets/d4513f81-254c-499c-a5de-a1dffef851ba)
 ---
 
 ![image](https://github.com/user-attachments/assets/5f99b7da-f41c-4f4f-aaa4-2b6284cd97f6)
