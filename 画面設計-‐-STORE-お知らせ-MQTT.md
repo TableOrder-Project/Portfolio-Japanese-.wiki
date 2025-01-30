@@ -11,6 +11,6 @@
 - Error Handling
 - 反応型 UI
 
-  ※Mosquitto 使用 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양
+  ※Mosquitto 使用 - QOS1 Message 最初 1回以上伝達、一番少ないMessage量
 
 ![image](https://github.com/user-attachments/assets/c55b1f61-7ac5-4180-92ea-378f26d48d6c)
