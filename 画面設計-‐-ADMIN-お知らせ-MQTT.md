@@ -3,7 +3,7 @@
 # Notice 
 - お知らせ生成 createNotice()
 - お知らせ照会 fetchNotices()
-- お知らせ修正updateNotice()
+- お知らせ修正 updateNotice()
 - お知らせ削除 deleteNotice()
 
 **※MQTT Mosquitto 使用 - QOS1 Message 最初 1回以上伝達、一番少ないMessage量**
